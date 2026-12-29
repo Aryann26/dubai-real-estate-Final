@@ -82,7 +82,7 @@ filtered["net_yield_pct"] = (filtered["net_annual_income"] / filtered["total_acq
 
 col1, col2, col3, col4 = st.columns(4)
 col1.metric("Total Transactions", f"{len(filtered):,}")
-col2.metric("Median Sale Price", f"AED {filtered['price_aed'].median():,.0f}")
+col2.metric("Median Sale Price", f"AED {filtered['price_aed'].median() / 1e6:,.2f}M")
 col3.metric("Median Price / sq.ft", f"AED {filtered['price_per_sqft'].median():,.0f}")
 col4.metric("Median Net Yield", f"{filtered['net_yield_pct'].median():.2f}%")
 
